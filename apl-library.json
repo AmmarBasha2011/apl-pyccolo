@@ -1,0 +1,20 @@
+{
+  "name": "pyccolo",
+  "package": "pyccolo",
+  "version": "1.0.0",
+  "title": "مكتبة pyccolo — مكتبة pyccolo للغة APL للغة APL",
+  "description": "مكتبة pyccolo للغة APL. كلمات عربية للغة APL تلف حزمة pyccolo.",
+  "entry": "pyccolo_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyccolo"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyccolo"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyccolo"
+}
